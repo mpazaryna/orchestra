@@ -19,7 +19,6 @@ the pieces it needs. (Amped per [ADR-002](.orchestra/adr/ADR-002-afk-first.md).)
 - [x] Human gates produce a notification and block until a human answers — AFK, not human-free (M3 demo: gate raised 13:10Z, answered 13:45Z, session resumed intact)
 - [ ] One full pipeline run completes AFK from intake to shipped
 - [ ] A scheduled repo-centric runner (headless Claude Code on a checkout, per ADR-003) survives human gates: pause in the repo, resume on approval
-- [ ] All orchestra-managed projects are visible and navigable in the workshop Astro site
 
 ## Context
 
@@ -39,7 +38,6 @@ speculation.
 | M2: MCP SDLC | .orchestra/work/m2-mcp-sdlc/prd.md | Done |
 | M5: AFK (repo-centric runner) | .orchestra/work/m5-afk/prd.md | In progress — 001 done, 002 next |
 | M3: Agent Lenny | .orchestra/work/m3-agent-lenny/prd.md | Parked — gate machinery proven, conductor-in-DO rejected (ADR-003) |
-| M4: Workshop | .orchestra/work/m4-workshop/prd.md | Last — ideally shipped *by* the pipeline |
 
 ## References
 
