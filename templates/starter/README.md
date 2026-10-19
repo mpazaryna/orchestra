@@ -26,6 +26,12 @@ Put it in your shell profile, or in a local `.env` you source. **Never
 commit it** — this repo's `.gitignore` already refuses `.env` and
 `.dev.vars`, and `.mcp.json` references the key only as `${ORCHESTRA_API_KEY}`.
 
+3. Optionally, a Context7 key (`export CONTEXT7_API_KEY=...`) for API/library
+   docs. The `context7` MCP server simply sits idle without it.
+4. On your first `claude` run, accept the prompt to enable the project's MCP
+   servers (`.mcp.json`). To skip the prompt, add `enableAllProjectMcpServers:
+   true` to your personal `.claude/settings.local.json` (gitignored).
+
 ---
 
 ## Your first session (5 minutes)

@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+# Generic pre-commit hook. When a project check script exists, it must pass before commit.
+# Switch the hooks on once per clone with scripts/setup-hooks.sh.
+root="$(git rev-parse --show-toplevel)"
+if [ -x "$root/scripts/check.sh" ]; then
+    if ! "$root/scripts/check.sh"; then
+        echo "[pre-commit] scripts/check.sh failed; commit blocked." >&2
+        exit 1
+    fi
+fi
+exit 0

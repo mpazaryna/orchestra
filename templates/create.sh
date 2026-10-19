@@ -13,14 +13,15 @@ mkdir -p "$TARGET"
 cp -R "$HERE/starter/." "$TARGET/"
 
 NAME="$(basename "$TARGET")"
-python3 - "$TARGET/README.md" "$NAME" "$IDEA" <<'PYEOF'
+python3 - "$NAME" "$IDEA" "$TARGET/README.md" "$TARGET/AGENTS.md" <<'PYEOF'
 import sys
-path, name, idea = sys.argv[1], sys.argv[2], sys.argv[3]
-with open(path) as fh:
-    text = fh.read()
-text = text.replace('{{PROJECT_NAME}}', name).replace('{{IDEA}}', idea)
-with open(path, 'w') as fh:
-    fh.write(text)
+name, idea = sys.argv[1], sys.argv[2]
+for path in sys.argv[3:]:
+    with open(path) as fh:
+        text = fh.read()
+    text = text.replace('{{PROJECT_NAME}}', name).replace('{{IDEA}}', idea)
+    with open(path, 'w') as fh:
+        fh.write(text)
 PYEOF
 
 cd "$TARGET"

@@ -4,6 +4,10 @@
       "type": "http",
       "url": "https://orchestra-mcp-sdlc.mpazbot.workers.dev/mcp",
       "headers": { "Authorization": "Bearer ${ORCHESTRA_API_KEY}" }
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp", "--api-key", "${CONTEXT7_API_KEY}"]
     }
   }
 }

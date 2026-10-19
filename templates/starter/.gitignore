@@ -5,3 +5,7 @@ node_modules/
 __pycache__/
 *.egg-info/
 .venv/
+.claude/worktrees/
+.claude/settings.local.json
+build/
+dist/
