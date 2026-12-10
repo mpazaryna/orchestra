@@ -10,4 +10,3 @@ dist/
 *.generated.ts
 
 # runner transcripts accumulate per tick; today's demo evidence stays tracked, future runs stay local
-apps/afk-runner/runs/

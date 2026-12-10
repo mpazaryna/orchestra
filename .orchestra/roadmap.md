@@ -1,7 +1,7 @@
 ---
 status: active
 created_on: 2026-06-09
-updated_on: 2026-06-11
+updated_on: 2026-12-10
 ---
 
 # Orchestra Roadmap
@@ -10,6 +10,9 @@ updated_on: 2026-06-11
 AFK, with humans only at the PRD and spec gates. The SDLC suite — skills, MCP
 server, agent — exists so the pipeline can run itself; any project can adopt
 the pieces it needs. (Amped per [ADR-002](.orchestra/adr/ADR-002-afk-first.md).)
+
+> **2026-12-10:** the AFK runner was removed. The objective above and the open
+> AFK criteria below no longer have a loop to run them, and await a new goal.
 
 ## Success Criteria
 
@@ -36,7 +39,7 @@ speculation.
 |-----------|----------|--------|
 | M1: Skills | .orchestra/work/m1-skills/prd.md | Done |
 | M2: MCP SDLC | .orchestra/work/m2-mcp-sdlc/prd.md | Done |
-| M5: AFK (repo-centric runner) | .orchestra/work/m5-afk/prd.md | In progress — 001 done, 002 next |
+| M5: AFK (repo-centric runner) | .orchestra/work/m5-afk/prd.md | Retired — runner removed 2026-12-10 (ADR-003 addendum) |
 | M3: Agent Lenny | .orchestra/work/m3-agent-lenny/prd.md | Parked — gate machinery proven, conductor-in-DO rejected (ADR-003) |
 
 ## References

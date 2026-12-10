@@ -27,7 +27,4 @@ TOOLS="$(mcp '{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}')"
 COUNT="$(echo "$TOOLS" | grep -o '"name":"orchestra_' | wc -l | tr -d ' ')"
 [[ "$COUNT" == "7" ]] || { echo "FAIL: expected 7 tools, got $COUNT"; exit 1; }
 
-AFK="$(mcp '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"orchestra_get_skill","arguments":{"name":"orchestra-afk"}}}')"
-echo "$AFK" | grep -q 'orchestra-afk' || { echo "FAIL: orchestra-afk not served"; exit 1; }
-
-echo "check OK: template matches the live server ($URL — instructions, 7 tools, orchestra-afk)"
+echo "check OK: template matches the live server ($URL — instructions, 7 tools)"

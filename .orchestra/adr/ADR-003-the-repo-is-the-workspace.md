@@ -89,3 +89,11 @@ forever. Decision, by the human:
 What M3 permanently contributed is unchanged: the proven gate lifecycle
 (raise → notify → async answer → resume), now living on as files and
 commits in the AFK runner, and the demo that forced this ADR.
+
+## Addendum — AFK runner removed (2026-12-10)
+
+The runner was still scheduled every 15 minutes against `~/workspace/relnotes`,
+which no longer exists, so every tick failed. Decision, by the human: remove
+it. `apps/afk-runner/` and the `orchestra-afk` skill are deleted from the tree,
+and git history is the record (last present at `04a8422`). The deployed server
+keeps serving the skill until its next deploy.

@@ -20,12 +20,9 @@ test('README covers every promised workflow section', () => {
   for (const required of [
     'Your first session',
     'Working at the keyboard',
-    'Going AFK',
     'Checking status',
     'ORCHESTRA_API_KEY',
     'Troubleshooting',
-    'gates/',
-    'status: answered',
   ]) {
     assert.ok(readme.includes(required), `README missing: ${required}`);
   }
