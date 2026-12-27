@@ -31,6 +31,17 @@ ADRs before acting on any work item. PRD before spec, spec before
 implementation, human approval at each gate. Write devlog entries via the
 deployed `orchestra_devlog_entry` tool and commit them.
 
+## Linear
+
+Query Linear via the GraphQL API directly (`POST https://api.linear.app/graphql`,
+`Authorization: <key>`) — not the `mcp__claude_ai_Linear__*` MCP tools, which
+lack access to the workspace.
+
+- **Workshed**, team **SHE** — where every small project lands
+  (`https://linear.app/workshed/team/SHE/projects/all`). Key `LINEAR_WORKSHED_API_KEY`
+  in `~/.api_keys`.
+- The old Singles/SIN workspace (`LINEAR_API_KEY_SINGLES`) is retired — don't use it.
+
 ## Development
 
 ```bash
