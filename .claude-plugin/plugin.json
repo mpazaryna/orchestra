@@ -1,0 +1,8 @@
+{
+  "name": "orchestra",
+  "description": "A software development lifecycle encoded for agents: ticket, PRD, spec, Gherkin, implement, review and merge, with human approval gates.",
+  "author": { "name": "Matthew Pazaryna", "url": "https://github.com/mpazaryna" },
+  "homepage": "https://github.com/mpazaryna/orchestra",
+  "repository": "https://github.com/mpazaryna/orchestra",
+  "keywords": ["sdlc", "planning", "prd", "spec", "gherkin", "code-review", "adr"]
+}

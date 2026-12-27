@@ -1,0 +1,13 @@
+{
+  "name": "mpazaryna",
+  "owner": { "name": "Matthew Pazaryna", "url": "https://github.com/mpazaryna" },
+  "description": "Orchestra, a software development lifecycle encoded for agents, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "orchestra",
+      "source": "./",
+      "description": "A software development lifecycle encoded for agents.",
+      "category": "engineering"
+    }
+  ]
+}
