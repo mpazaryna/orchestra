@@ -1,8 +1,38 @@
 {
   "name": "orchestra",
   "description": "A software development lifecycle encoded for agents: ticket, PRD, spec, Gherkin, implement, review and merge, with human approval gates.",
-  "author": { "name": "Matthew Pazaryna", "url": "https://github.com/mpazaryna" },
+  "author": {
+    "name": "Matthew Pazaryna",
+    "url": "https://github.com/mpazaryna"
+  },
   "homepage": "https://github.com/mpazaryna/orchestra",
   "repository": "https://github.com/mpazaryna/orchestra",
-  "keywords": ["sdlc", "planning", "prd", "spec", "gherkin", "code-review", "adr"]
+  "keywords": [
+    "sdlc",
+    "planning",
+    "prd",
+    "spec",
+    "gherkin",
+    "code-review",
+    "adr"
+  ],
+  "skills": [
+    "./skills/orchestra-adr",
+    "./skills/orchestra-devlog",
+    "./skills/orchestra-eval",
+    "./skills/orchestra-gherkin",
+    "./skills/orchestra-implement",
+    "./skills/orchestra-merge",
+    "./skills/orchestra-milestone",
+    "./skills/orchestra-plan",
+    "./skills/orchestra-prd",
+    "./skills/orchestra-program",
+    "./skills/orchestra-review",
+    "./skills/orchestra-roadmap",
+    "./skills/orchestra-scaffold",
+    "./skills/orchestra-spec",
+    "./skills/orchestra-ticket",
+    "./skills/orchestra-uml",
+    "./skills/orchestra-usher"
+  ]
 }

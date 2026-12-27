@@ -49,7 +49,7 @@ function parseSkill(raw, dir) {
 }
 
 const skills = readdirSync(skillsDir, { withFileTypes: true })
-  .filter((e) => e.isDirectory())
+  .filter((e) => e.isDirectory() && e.name !== 'in-progress')
   .map((e) => {
     const dir = join(skillsDir, e.name);
     return {
