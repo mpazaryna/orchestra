@@ -10,11 +10,10 @@
 - Each work item in `.orchestra/work/<item>/` has an approved PRD before its spec, and an
   approved spec (with scenarios) before any code. A human approves each, and nothing moves
   without that approval.
-- When the `orchestra` MCP server is connected, use it. Call `orchestra_list_skills`, then
-  `orchestra_get_skill` for the activity (PRD, spec, gherkin, implement, review, merge) and
-  follow that playbook. Get the approval steps from `orchestra_get_gates`, and record each
-  session with `orchestra_devlog_entry` (write the file it returns). When it isn't connected,
-  use the templates in `.orchestra/work/TEMPLATES/`.
+- Use the Orchestra skill for the activity (`orchestra-prd`, `orchestra-spec`,
+  `orchestra-gherkin`, `orchestra-implement`, `orchestra-review`, `orchestra-merge`) and record
+  each session with `orchestra-devlog`. When the skills aren't installed, use the templates in
+  `.orchestra/work/TEMPLATES/`.
 - Record significant decisions as ADRs in `.orchestra/adr/`, numbered after the last one.
 
 ## Hard Rules

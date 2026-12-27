@@ -1,6 +1,10 @@
 # orchestra
 
-> Agentic SDLC runtime — MCP server, Think agent, and skills for the full development lifecycle.
+> A software development lifecycle encoded for agents, shipped as skills.
+
+**The MCP server (`apps/mcp-sdlc`) is deprecated.** It still runs for projects
+that already use it. New projects should install the skills. See
+[ADR-007](.orchestra/adr/ADR-007-mcp-server-deprecated.md).
 
 ## Brief
 

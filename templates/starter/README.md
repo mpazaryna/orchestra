@@ -4,11 +4,11 @@
 
 This project runs on [Orchestra](https://github.com/mpazaryna/orchestra) — a
 software development lifecycle your coding agent follows. The process
-(stages, playbooks, quality bars) arrives over the wire from a deployed MCP
-server; **this repository holds everything else**: the plans, the decisions,
-and the code. You stay in charge at the approval gates.
+(playbooks, quality bars) comes from the Orchestra skills; **this repository
+holds everything else**: the plans, the decisions, and the code. You stay in
+charge at the approval gates.
 
-You don't need to learn the process. Your agent fetches it. You need to know
+You don't need to learn the process. Your agent follows it. You need to know
 two things: how to start and how to approve.
 
 ---
@@ -16,18 +16,18 @@ two things: how to start and how to approve.
 ## Prerequisites
 
 1. [Claude Code](https://claude.com/claude-code) installed (`claude` on your PATH).
-2. The Orchestra API key in your environment:
+2. The Orchestra skills, installed once per machine:
 
 ```bash
-export ORCHESTRA_API_KEY="<ask the orchestra operator for this>"
+claude plugin marketplace add mpazaryna/orchestra
+claude plugin install orchestra@mpazaryna
 ```
 
-Put it in your shell profile, or in a local `.env` you source. **Never
-commit it** — this repo's `.gitignore` already refuses `.env` and
-`.dev.vars`, and `.mcp.json` references the key only as `${ORCHESTRA_API_KEY}`.
+Skip this if `orchestra-*` skills are already linked into `~/.claude/skills`.
 
 3. Optionally, a Context7 key (`export CONTEXT7_API_KEY=...`) for API/library
-   docs. The `context7` MCP server simply sits idle without it.
+   docs. The `context7` MCP server simply sits idle without it. **Never commit
+   keys** — this repo's `.gitignore` already refuses `.env` and `.dev.vars`.
 4. On your first `claude` run, accept the prompt to enable the project's MCP
    servers (`.mcp.json`). To skip the prompt, add `enableAllProjectMcpServers:
    true` to your personal `.claude/settings.local.json` (gitignored).
@@ -89,5 +89,4 @@ No dashboard — the repo is the status:
 
 | Symptom | Fix |
 |---|---|
-| Agent says it has no orchestra tools | Run `/mcp` in Claude Code — is the `orchestra` server connected? Is `ORCHESTRA_API_KEY` exported in *this* shell? |
-| 401 from the server | Key is wrong or missing; re-export and restart the session |
+| Agent does not know the Orchestra skills | Check `/plugin` or `~/.claude/skills`, then start a new session |

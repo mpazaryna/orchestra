@@ -33,7 +33,7 @@ cat <<EOF
 created: $TARGET
 
 next steps:
-  1. export ORCHESTRA_API_KEY="<your key>"
+  1. install the Orchestra skills, if you have not (see the README)
   2. cd $TARGET
   3. claude          # then follow "Your first session" in the README
 EOF

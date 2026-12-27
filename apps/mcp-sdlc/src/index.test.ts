@@ -70,6 +70,7 @@ describe('POST /mcp — authorized', () => {
     const res = await mcp({ jsonrpc: '2.0', id: 0, method: 'initialize', params: {} });
     const body = await res.json() as { result: { instructions?: string } };
     expect(body.result.instructions).toBeDefined();
+    expect(body.result.instructions).toMatch(/^DEPRECATED/);
     expect(body.result.instructions).toContain('orchestra_list_stages');
     expect(body.result.instructions).toMatch(/before writing (any )?code/i);
   });

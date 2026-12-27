@@ -44,6 +44,8 @@ export default {
             // tool do" — only initialize instructions can answer "why reach for
             // this catalog at all". This is the catalog's entry point.
             instructions:
+              'DEPRECATED: this server still works but gets no new features. If orchestra-* skills ' +
+              'are installed, use those instead of this server. ' +
               'This server provides Orchestra, a complete software development lifecycle for ' +
               'agents: ordered stages with human approval gates, full playbooks (skills), project ' +
               'scaffolding, and devlogs. When starting, resuming, or planning ANY work in this ' +
