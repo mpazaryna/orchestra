@@ -42,7 +42,7 @@ Before generating anything, read context:
 4. Glob `.orchestra/work/` — find the highest existing work item number to determine the next ID
 
 **If $ARGUMENTS names an existing work item folder** (e.g. `0023-feature-name` or a path under `.orchestra/work/`):
-- Read whatever files exist: `prd.md`, `spec.md`, `gherkin-spec.md`
+- Read whatever files exist: `prd.md`, `spec.md`, `gherkin.md` (older work items may have `gherkin-spec.md`)
 - Check their `status` frontmatter fields
 - Resume from the first incomplete step — do not regenerate already-approved artifacts
 
@@ -273,7 +273,7 @@ Feature: {feature name — matches spec title exactly}
 Present the complete Gherkin. Apply the gate protocol.
 
 **On approval:**
-- Write to `.orchestra/work/{id}-{name}/gherkin-spec.md`
+- Write to `.orchestra/work/{id}-{name}/gherkin.md`
 - **Advance to Step 5**
 
 ---
@@ -287,7 +287,7 @@ Planning complete: {id}-{name}
 
   .orchestra/work/{id}-{name}/prd.md          [approved]
   .orchestra/work/{id}-{name}/spec.md          [approved]
-  .orchestra/work/{id}-{name}/gherkin-spec.md  [approved]
+  .orchestra/work/{id}-{name}/gherkin.md  [approved]
 
 Ready for execution. Run /orchestra-implement {work-item-name} to begin.
 ```

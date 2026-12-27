@@ -47,8 +47,8 @@ If no path or name is provided, STOP and ask the user to provide one.
 ### Step 3: Generate Gherkin
 
 Write the output file in the same directory as the source file:
-- If source is `spec.md` → write `gherkin-spec.md`
-- If source is `prd.md` → write `gherkin-prd.md`
+- Always write `gherkin.md`, whether the source is `spec.md` or `prd.md`
+- The `> Source:` line in the file records which one it came from
 
 Output format:
 
@@ -97,6 +97,6 @@ Feature: <feature name from PRD/spec title>
 ### Step 5: Report
 
 Tell the user:
-- Path to the generated `gherkin-spec.md` or `gherkin-prd.md`
+- Path to the generated `gherkin.md`
 - How many scenarios were generated
 - Any acceptance criteria from the source that couldn't be mapped to a scenario (and why)

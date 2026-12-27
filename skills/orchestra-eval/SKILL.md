@@ -154,7 +154,7 @@ Overall: {passed}/{total} assertions passed ({pass_rate}%)
 ### Failed Assertions ({N} total)
 1. [test-1] prd.md contains no framework or library names
    → Found "pytest" in line 12
-2. [test-1] gherkin-spec.md contains at least one error scenario
+2. [test-1] gherkin.md contains at least one error scenario
    → No scenario with error, invalid, or fail in its name
 
 ### Next Steps

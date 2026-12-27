@@ -109,7 +109,7 @@ Everything lives under `.orchestra/` in the project root:
 │   └── {id}-{name}/
 │       ├── prd.md          — The what and why
 │       ├── spec.md         — The how
-│       └── gherkin-spec.md — Acceptance criteria
+│       └── gherkin.md      — Acceptance criteria
 ├── adr/
 │   └── 001-*.md            — Architectural decisions, numbered
 └── devlog/
